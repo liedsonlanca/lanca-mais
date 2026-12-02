@@ -195,14 +195,14 @@ export const services: Service[] = [
     slug: "trafego-pago",
     name: "Tráfego Pago",
     shortDescription:
-      "Campanhas de performance com metas claras e otimização constante.",
+      "Anúncios no Meta Ads que transformam visualização em cliente.",
     description:
-      "Gestão de campanhas em Meta Ads, Google Ads e demais plataformas, com foco em geração de leads qualificados e retorno mensurável sobre o investimento.",
+      "Gestão completa de campanhas no Meta Ads (Instagram e Facebook), do planejamento ao relatório: público certo, criativos da própria agência, conversas no WhatsApp e acompanhamento diário.",
     bullets: [
-      "Estruturação de campanhas e públicos",
-      "Criativos pensados para conversão",
-      "Otimização contínua com base em dados",
-      "Relatórios de performance com recomendações",
+      "Planejamento, público e configuração das campanhas",
+      "Criativos testados em Feed, Stories e Reels",
+      "Otimização e acompanhamento diário",
+      "Relatório mensal com os próximos passos",
     ],
   },
   {

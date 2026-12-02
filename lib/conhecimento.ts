@@ -61,9 +61,20 @@ continua sendo o time de casa. Inclui auditoria de perfil.
 AUDIOVISUAL — do roteiro à edição final. Vídeo pensado para prender nos
 primeiros segundos e comunicar até o fim.
 
-TRÁFEGO PAGO — campanhas em Meta Ads e Google, com público, criativo e
-otimização acompanhados. O objetivo é oportunidade real, não volume de
-clique.
+TRÁFEGO PAGO — gestão completa de anúncios no Meta Ads (Instagram e
+Facebook): planejamento, segmentação por região, perfil e interesse,
+configuração, testes de criativos em Feed, Stories e Reels, otimização,
+acompanhamento diário, relatório mensal e integração com o design e o
+audiovisual da própria agência. Princípio: intenção antes de volume — nada
+vai ao ar sem objetivo, público e mensagem. Método em quatro etapas:
+estruturação, implementação, monitoramento e reajuste. Também faz campanhas
+que levam a pessoa direto para uma conversa no WhatsApp. A verba de anúncios
+é paga direto à plataforma e não faz parte do valor da gestão. Resultados
+reais de campanhas da equipe (pode citar): 75 conversas no WhatsApp a
+R$ 4,22 cada; +367% em resultados; 34,1 mil resultados no total; 101 mil
+visualizações no melhor criativo; 95% da verba no público que mais converte,
+a R$ 6,67 por resultado. Não promete esses números para outro negócio: cada
+mercado responde de um jeito.
 
 IDENTIDADE VISUAL — naming, conceito, logotipo, paleta, tipografia e
 aplicações. Para a marca ser lembrada, e não confundida com a vizinha.

@@ -144,9 +144,11 @@ export const RESPOSTAS_PRONTAS: GrupoDeRespostas[] = [
       {
         rotulo: "Tráfego pago",
         texto:
-          "No tráfego pago a gente cuida de público, criativo e otimização, " +
-          "em Meta Ads e Google. O objetivo é oportunidade real de negócio, " +
-          "e não volume de clique.",
+          "No tráfego pago a gente faz a gestão completa no Meta Ads " +
+          "(Instagram e Facebook): planejamento, público, criativos da " +
+          "própria agência, acompanhamento diário e relatório mensal. Numa " +
+          "campanha recente foram 75 conversas no WhatsApp a R$ 4,22 cada. " +
+          "A verba dos anúncios é paga direto à plataforma, à parte da gestão.",
       },
       {
         rotulo: "Audiovisual",

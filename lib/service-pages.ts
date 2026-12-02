@@ -448,79 +448,100 @@ export const servicePages: Record<string, ServicePage> = {
     ctaLabel: "Quero vídeos profissionais",
   },
 
+  // Atualizado em 02/12/2026 a partir do portfólio oficial do serviço
+  // ("Portfólio Tráfego Pago · LANÇA+", na pasta de briefings da agência):
+  // textos, entregas, método, diferenciais e os números de campanhas reais.
   "trafego-pago": {
     slug: "trafego-pago",
-    heroKicker: "Performance com método",
+    heroKicker: "Intenção antes de volume",
     heroSubtitle:
-      "Anúncio não é sorte nem mágica: é público certo, criativo certo e otimização constante. Campanhas que trazem oportunidades reais, não só cliques.",
+      "Tráfego pago não é gasto, é investimento. A LANÇA+ coloca a sua marca na frente das pessoas certas, no momento certo, e transforma visualização em cliente.",
     deliverables: [
-      "Meta Ads",
-      "Google Ads",
-      "Públicos e segmentação",
-      "Criativos de conversão",
-      "Otimização contínua",
-      "Relatórios de performance",
+      "Planejamento das campanhas",
+      "Segmentação de público",
+      "Configuração no Meta Ads",
+      "Testes de criativos (Feed, Stories e Reels)",
+      "Otimização de público, anúncio e verba",
+      "Acompanhamento diário",
+      "Relatório mensal",
+      "Integração com design e audiovisual",
     ],
     manifesto: {
-      statement:
-        "Impulsionar post não é tráfego pago. É queimar verba com pressa.",
+      statement: "Não anunciamos por anunciar.",
       body: [
-        "Tráfego pago de verdade começa antes do anúncio: público mapeado, oferta clara, criativo pensado para conversão e uma página pronta para receber quem clica.",
-        "Na LANÇA+, cada campanha tem meta definida, acompanhamento diário e otimização baseada em dados, o investimento vira aprendizado composto, não aposta.",
+        "Depender só de indicação já não basta. Com tráfego pago bem gerido, a sua marca atrai clientes todos os dias, e não só quando alguém indica.",
+        "Nada vai ao ar sem objetivo, público e mensagem definidos. Depois, os números são olhados todos os dias, e a verba vai para onde o resultado aparece.",
       ],
     },
     features: [
       {
-        title: "Estrutura de campanha",
+        title: "Estratégia antes do anúncio",
         description:
-          "Funil completo: campanhas de reconhecimento, consideração e conversão trabalhando juntas, não anúncios soltos.",
+          "Objetivo, público e mensagem definidos antes de qualquer anúncio ir ao ar.",
       },
       {
-        title: "Criativos que convertem",
+        title: "Criativo e campanha juntos",
         description:
-          "Imagens, vídeos e copies produzidos pelo nosso time criativo, testados e substituídos quando saturam.",
+          "Design, audiovisual e tráfego na mesma agência: o anúncio é pensado junto com a campanha, e não encomendado à parte.",
       },
       {
-        title: "Otimização diária",
+        title: "Acompanhamento diário",
         description:
-          "Acompanhamento constante de CPL, CTR e ROAS, com realocação de verba para o que performa melhor.",
+          "Ajustes enquanto a campanha roda, e não só no fim do mês.",
       },
       {
-        title: "Relatório sem caixa-preta",
+        title: "Transparência",
         description:
-          "Você sabe exatamente quanto investiu, quanto voltou e o que vamos fazer diferente no próximo ciclo.",
+          "Relatório mensal com resultados reais, explicados, e os próximos passos definidos.",
+      },
+      {
+        title: "Atendimento próximo",
+        description:
+          "Equipe em Cajazeiras, que conhece a região e o público que você quer alcançar.",
+      },
+      {
+        title: "Decisão por dados",
+        description:
+          "Segmentação por região, perfil e interesse, e a verba concentrada no público que mais converte.",
       },
     ],
     process: [
       {
-        title: "Diagnóstico e metas",
-        description:
-          "Definimos o objetivo, a verba e a métrica que decide se deu certo.",
-      },
-      {
         title: "Estruturação",
         description:
-          "As campanhas são montadas nas plataformas certas para esse objetivo.",
+          "Negócio, mercado e público analisados para definir a estratégia de cada campanha.",
       },
       {
-        title: "Veiculação",
+        title: "Implementação",
         description:
-          "Os anúncios entram no ar e são testados até encontrarem o que responde melhor.",
+          "Campanhas, públicos e criativos configurados para o objetivo definido.",
       },
       {
-        title: "Otimização e escala",
+        title: "Monitoramento",
         description:
-          "O que não performa sai, o que funciona ganha verba, com relatório claro a cada ciclo.",
+          "Custo por resultado, alcance, conversas e qualidade do público, acompanhados todos os dias.",
+      },
+      {
+        title: "Reajuste",
+        description:
+          "Ajustes onde precisa e relatório claro do que funcionou e do que vem a seguir.",
       },
     ],
+    // Números reais de campanhas conduzidas pela equipe de tráfego da
+    // LANÇA+, como estão no portfólio do serviço.
     results: [
-      "Leads qualificados chegando com previsibilidade",
-      "Custo por lead controlado e otimizado ciclo a ciclo",
-      "Verba investida onde os dados mostram retorno",
-      "Criativos renovados antes de saturar",
-      "Clareza total sobre o retorno de cada real investido",
+      "75 conversas no WhatsApp a R$ 4,22 cada, numa campanha de mensagens",
+      "+367% em resultados e 34,1 mil resultados no total",
+      "101 mil visualizações no melhor criativo",
+      "95% da verba no público que mais converte, a R$ 6,67 por resultado",
+      "Clientes chegando todos os dias, e não só por indicação",
     ],
     faq: [
+      {
+        question: "Em quais plataformas vocês anunciam?",
+        answer:
+          "Trabalhamos com Meta Ads: anúncios no Instagram e no Facebook, no Feed, nos Stories e nos Reels, incluindo campanhas que levam a pessoa direto para uma conversa no WhatsApp.",
+      },
       {
         question: "Qual o investimento mínimo em anúncios?",
         answer:
@@ -529,17 +550,17 @@ export const servicePages: Record<string, ServicePage> = {
       {
         question: "A verba de anúncio está incluída no valor?",
         answer:
-          "Não. O investimento é pago por você diretamente às plataformas, e o nosso valor é o da gestão. Assim você enxerga exatamente para onde vai cada real.",
+          "Não. A verba é investida diretamente na plataforma e não faz parte da gestão. Assim você enxerga exatamente para onde vai cada real.",
       },
       {
         question: "A partir de quando dá para saber se está funcionando?",
         answer:
-          "As primeiras leituras aparecem nos primeiros dias. O ajuste fino leva algumas semanas, porque campanha boa se constrói com dado, e não com palpite.",
+          "As primeiras leituras aparecem nos primeiros dias, e os números são acompanhados diariamente. O ajuste fino leva algumas semanas, porque campanha boa se constrói com dado, e não com palpite.",
       },
       {
         question: "Vocês criam os anúncios ou eu envio?",
         answer:
-          "Criamos. Se você já tiver material produzido, avaliamos junto o que vale aproveitar.",
+          "Criamos: design e audiovisual são da própria agência, pensados junto com a campanha. Se você já tiver material produzido, avaliamos junto o que vale aproveitar.",
       },
       {
         question: "Meu segmento pode anunciar?",
