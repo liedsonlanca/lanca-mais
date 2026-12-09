@@ -4,7 +4,7 @@
 //
 // A tela da conversa é desenhada no servidor, e `toLocaleString` sem fuso
 // usa o fuso de quem desenha. O servidor da Vercel roda em UTC, então uma
-// mensagem das 14h aparecia como 17h para quem estava em João Pessoa — três
+// mensagem das 14h aparecia como 17h para quem estava em Cajazeiras — três
 // horas adiantada, sem nada na tela indicando isso.
 //
 // A lista ao lado é desenhada no navegador, e ali a hora saía certa. Duas

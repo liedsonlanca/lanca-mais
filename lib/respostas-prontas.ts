@@ -209,9 +209,10 @@ export const RESPOSTAS_PRONTAS: GrupoDeRespostas[] = [
       {
         rotulo: "Onde ficam",
         texto:
-          "A gente fica em João Pessoa, na Paraíba, e atende cliente de " +
-          "outras cidades e estados — reunião por chamada é rotina, e " +
-          "gravação presencial a gente combina conforme o projeto.",
+          "A gente fica em Cajazeiras, na Paraíba: Rua Epifânio Sobreira, " +
+          "74, 2º andar, no Centro. Para quem é de fora, a conversa pode ser " +
+          "por chamada, e gravação presencial a gente combina conforme o " +
+          "projeto.",
       },
     ],
   },

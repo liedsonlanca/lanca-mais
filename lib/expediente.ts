@@ -14,7 +14,7 @@
 //
 // O servidor da Vercel roda em UTC, e o navegador do visitante roda no fuso
 // dele — que pode ser outro. Nenhum dos dois serve para responder "a equipe
-// está trabalhando agora?", porque quem trabalha é a equipe, em João Pessoa.
+// está trabalhando agora?", porque quem trabalha é a equipe, em Cajazeiras.
 //
 // America/Recife, e não America/Sao_Paulo: a Paraíba não teve horário de
 // verão nem quando o Sudeste teve, e se ele voltar um dia os dois fusos
@@ -36,7 +36,7 @@ const JANELAS = [
  */
 const DIAS_UTEIS = [1, 2, 3, 4, 5];
 
-/** Que horas são em João Pessoa, independentemente de onde o código roda. */
+/** Que horas são em Cajazeiras, independentemente de onde o código roda. */
 function agoraNaParaiba(quando = new Date()) {
   // `en-GB` para o relógio de 24 horas sair sem "am/pm" e sem o "24:00" que
   // o `en-US` devolve à meia-noite.

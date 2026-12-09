@@ -96,9 +96,9 @@ proposta de caminho — não é orçamento automático nem e-mail de robô.
 
 Quem prefere falar antes de preencher pode chamar no WhatsApp.
 
-A LANÇA+ atende de João Pessoa e trabalha com cliente de outras cidades e
-estados; reunião por chamada é rotina, e gravação presencial se combina
-conforme o projeto.
+A LANÇA+ fica em Cajazeiras, na Paraíba: Rua Epifânio Sobreira, 74, 2º
+andar, Centro. Não tem outra sede. Para quem é de fora, a conversa pode ser
+por chamada, e gravação presencial se combina conforme o projeto.
 `.trim();
 
 /**
@@ -138,7 +138,8 @@ você.
 site e arquitetura — e o ponto da agência é integrar isso, em vez de
 entregar peça solta.
 
-"Onde vocês ficam?" — João Pessoa, Paraíba. O atendimento também é remoto.
+"Onde vocês ficam?" — Cajazeiras, Paraíba (Rua Epifânio Sobreira, 74, 2º
+andar, Centro). Não diga outra cidade.
 `.trim();
 
 /**
