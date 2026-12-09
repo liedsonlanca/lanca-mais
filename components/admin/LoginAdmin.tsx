@@ -102,6 +102,18 @@ export default function LoginAdmin() {
         )}
       </div>
 
+      {/* O "usuário" escondido que separa esta senha da senha de
+          pré-visualização do site no gerenciador do navegador (ver
+          FormularioAcesso.tsx). */}
+      <input
+        type="text"
+        name="usuario"
+        autoComplete="username"
+        value="Painel LANÇA+"
+        readOnly
+        hidden
+      />
+
       <div className="relative">
         <input
           id="senha-admin"

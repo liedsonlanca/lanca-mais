@@ -63,6 +63,20 @@ export default function FormularioAcesso() {
             transition={{ duration: 0.4, ease: [0.22, 1, 0.36, 1] }}
             className="mx-auto flex w-full max-w-sm flex-col gap-3 sm:flex-row"
           >
+            {/* Um "usuário" escondido só para o gerenciador de senhas.
+
+                Esta tela e o login do painel moram no mesmo domínio e só
+                pedem senha. Sem usuário, o Chrome achava que eram o mesmo
+                login: salvava uma senha e a preenchia na outra tela. Com
+                nomes diferentes, ele guarda as duas separadas. */}
+            <input
+              type="text"
+              name="usuario"
+              autoComplete="username"
+              value="Pré-visualização do site"
+              readOnly
+              hidden
+            />
             <label htmlFor="senha" className="sr-only">
               Senha de acesso
             </label>
